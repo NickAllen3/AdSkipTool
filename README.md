@@ -138,7 +138,7 @@ Android Studio 已安装好。
 
 **推荐验证步骤:**
 
-1. 覆盖安装最新版(1.0.8),确认无障碍权限开启
+1. 覆盖安装最新版(1.1.0),确认无障碍权限开启
 2. 打开一次红果广告(竖屏一次、横屏一次),返回助手 App
 3. 竖屏日志应依次出现 `DETECT_SUCCESS`、`GESTURE_DISPATCHED`、`GESTURE_COMPLETED`;横屏应多一条 `LANDSCAPE_FALLBACK`
 4. 点「拉取日志」刷新;点「导出 TXT」选择手机保存位置,即可把日志文件发送或复制到电脑
